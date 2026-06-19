@@ -1,6 +1,6 @@
 # 🌐 Wikipedia Clone - Audi History
 
-> 🔗 Live Project: [Click here to view the live site](https://seu-usuario.github.io/seu-repositorio/)
+> 🔗 Live Project: [Click here to view the live site](https://poweur.github.io/trilha-html-modulo-3-main/)
 
 
 
